@@ -1,0 +1,23 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Runtime databases and SQLite sidecars
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Runtime learned/generated data
+learned_*.json
+unmatched_questions.jsonl
+backups/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local logs and deployment artifacts
+*.log
+.DS_Store
